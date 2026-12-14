@@ -16,7 +16,9 @@ H2=Clientes que já tenham hábitos de consumo online geram ticket médio e rece
 ## Formato da análise
 Através de pré-processamento e decisões
 D1.Remoção de registros duplicados
+
 D2.Tratamento de Valores Ausentes em CustomerID
+
 D3.Limpeza de Valores Zero e Negativos
 
 ## Respostas e conclusão
@@ -24,7 +26,9 @@ A resposta e analise conclusiva do MVP é apresentado na seção 6.
 
 ## Autor 
 Christopher Silva
+
 Pós-graduação em ciência de dados e analytics
+
 Dezembro de 2026
 
 
