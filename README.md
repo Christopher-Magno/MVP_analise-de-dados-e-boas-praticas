@@ -15,6 +15,7 @@ H2=Clientes que já tenham hábitos de consumo online geram ticket médio e rece
 
 ## Formato da análise
 Através de pré-processamento e decisões
+
 D1.Remoção de registros duplicados
 
 D2.Tratamento de Valores Ausentes em CustomerID
